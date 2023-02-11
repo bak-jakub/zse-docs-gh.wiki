@@ -2,8 +2,8 @@
 # Spis treści
 
 ## Podstrony:
-* JavaDoc
-* PyDoc
-* Sphinx
-* phpDocumentator
-* Autor
+* [JavaDoc](JavaDoc)
+* [PyDoc](PyDoc)
+* [Sphinx](Sphinx)
+* [phpDocumentator](phpDocumentator)
+* [Autor](Autor)
